@@ -9,6 +9,11 @@ Independent developer focused on **quantitative systems reliability, zero-depend
 
 ### Featured Open-Source Projects
 
+[![zero-dep-svg-dashboard CI](https://github.com/chenqi3366/zero-dep-svg-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/chenqi3366/zero-dep-svg-dashboard/actions/workflows/ci.yml)
+[![tg-privacy-guard CI](https://github.com/chenqi3366/tg-privacy-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/chenqi3366/tg-privacy-guard/actions/workflows/ci.yml)
+
+▶ **[Live Demo — zero-dep-svg-dashboard](https://chenqi3366.github.io/zero-dep-svg-dashboard/)** — single-file offline HTML + inline SVG dashboard, zero CDN, zero network requests.
+
 | Repository | Description | Stack |
 | --- | --- | --- |
 | [**zero-dep-svg-dashboard**](https://github.com/chenqi3366/zero-dep-svg-dashboard) | Pure Python stdlib generator for zero-CDN, single-file offline HTML + inline SVG financial & telemetry dashboards (dual-layer NAV/drawdown, semicircle drift gauge, atomic write). | Python 3.10+ (stdlib only), Inline SVG, pytest |
