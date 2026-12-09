@@ -3,6 +3,7 @@
 Building small, stdlib-only Python tools for quantitative workflows, offline monitoring, and unattended agent/API pipelines.
 
 [![xai-resilient-client CI](https://github.com/chenqi3366/xai-resilient-client/actions/workflows/ci.yml/badge.svg)](https://github.com/chenqi3366/xai-resilient-client/actions/workflows/ci.yml)
+[![causal-market-guard CI](https://github.com/chenqi3366/causal-market-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/chenqi3366/causal-market-guard/actions/workflows/ci.yml)
 [![zero-dep-svg-dashboard CI](https://github.com/chenqi3366/zero-dep-svg-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/chenqi3366/zero-dep-svg-dashboard/actions/workflows/ci.yml)
 [![tg-privacy-guard CI](https://github.com/chenqi3366/tg-privacy-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/chenqi3366/tg-privacy-guard/actions/workflows/ci.yml)
 
@@ -13,5 +14,6 @@ Building small, stdlib-only Python tools for quantitative workflows, offline mon
 | Repository | What it does | Dependencies |
 | --- | --- | --- |
 | [**xai-resilient-client**](https://github.com/chenqi3366/xai-resilient-client) | Stdlib client for the xAI Grok API with hard token/USD budget caps, circuit breaker retries, and pre-flight secret redaction. | Python 3.10+ stdlib only |
+| [**causal-market-guard**](https://github.com/chenqi3366/causal-market-guard) | Guards for unattended market data pipelines: intraday bar stripping, strict causal cutoffs, tiered stale gates, per-source circuit breakers. | Python 3.10+ stdlib only |
 | [**zero-dep-svg-dashboard**](https://github.com/chenqi3366/zero-dep-svg-dashboard) | Single-file offline HTML + inline SVG generator for NAV, underwater drawdown, and allocation drift gauges. | Python 3.10+ stdlib only |
 | [**tg-privacy-guard**](https://github.com/chenqi3366/tg-privacy-guard) | Telegram alert wrapper and 3-stage dead-man's switch that blocks account IDs, balances, and tokens before HTTP dispatch. | Python 3.10+ stdlib only |
